@@ -5,8 +5,9 @@ The ultimate goal of this project is to have a fully autonomous driving system t
 
 ## **System Overview**
 Below is a very brief overview of the whole system
-![Brief system overview](D:\Private\Interest\projects\Self_Driving_System_for_UGV\System_brief.jpg)
-***
+![Brief system overview](images/System_brief.jpg)
+
+
 ## **Application**
 Personal use or public transportation. The more the better.
 ### **Advantages**
