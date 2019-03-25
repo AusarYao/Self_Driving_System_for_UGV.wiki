@@ -4,6 +4,8 @@
 The ultimate goal of this project is to have a fully autonomous driving system that can adapt to multiple terrains and relies solely on machine-vision for navigation. The system consists of a Raspberry Pi, an Android phone, and a server(my laptop). The vehicle can also be controlled remotely with a xBox joystick that is connected to the server.
 
 ## **System Overview**
+Below is a very brief overview of the whole system
+![Brief system overview](D:\Private\Interest\projects\Self_Driving_System_for_UGV\System_brief.jpg)
 ***
 ## **Application**
 Personal use or public transportation. The more the better.
